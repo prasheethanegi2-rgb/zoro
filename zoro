@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roronoa Zoro | Pirate Hunter</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --text-color: #c9d1d9;
+            --accent-color: #1f8754; /* Moss Green */
+            --card-bg: #161b22;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            border-bottom: 2px solid var(--accent-color);
+            background-color: var(--card-bg);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+            text-decoration: line-through; /* Sharp cutting effect */
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(to bottom, var(--card-bg), var(--bg-color));
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+            color: #fff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid #30363d;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .lost-btn {
+            background-color: var(--accent-color);
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-family: inherit;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+
+        .lost-btn:hover {
+            background-color: #156539;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            border-top: 1px solid #30363d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ZORO.</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#swords">Arsenal</a>
+            <a href="#experience">Experience</a>
+            <a href="#" onclick="getLost()">Navigation</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Roronoa Zoro</h1>
+        <p>Combatant of the Straw Hat Pirates | Master of Santoryu</p>
+        <p><i>"If I die here, then I'm a man who could only go this far."</i></p>
+    </section>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>First mate (unofficially) of the Straw Hat Pirates. My goal is simple: defeat Dracule Mihawk and become the World's Strongest Swordsman. I spend my days training with massive weights, sleeping, drinking sake, and keeping our rubber captain out of trouble. Do not ask me for directions.</p>
+        </section>
+
+        <hr style="border-color: #30363d; margin: 40px 0;">
+
+        <section id="swords">
+            <h2>The Arsenal (Projects)</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Wado Ichimonji</h3>
+                    <p>A Meito belonging to the Great Grade. Carried in the mouth. Inherited from Kuina. Absolute loyalty.</p>
+                </div>
+                <div class="card">
+                    <h3>Sandai Kitetsu</h3>
+                    <p>A Grade sword. The cursed blade. Chose me after I tested my luck against its curse.</p>
+                </div>
+                <div class="card">
+                    <h3>Enma</h3>
+                    <p>An O Wazamono grade sword. Formerly wielded by Kozuki Oden. Excessively drains Busoshoku Haki—perfect for cutting down Kaido.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border-color: #30363d; margin: 40px 0;">
+
+        <section id="experience">
+            <h2>Skills & Masteries</h2>
+            <ul class="skills-list">
+                <li><strong>Santoryu (Three Sword Style):</strong> Advanced mastery, including Secret Techniques like <i>Sanzen Sekai</i>.</li>
+                <li><strong>Haki:</strong> Proficient in Haoshoku (Conqueror's) and Busoshoku (Armament) Haki.</li>
+                <li><strong>Physical Endurance:</strong> Survived taking in all of Luffy's pain at Thriller Bark. (Nothing happened).</li>
+                <li><strong>Directional Awareness:</strong> 0/10 (Consistently walks north when told to go up stairs).</li>
+            </ul>
+        </section>
+
+        <section style="text-align: center; margin-top: 50px;">
+            <h3>Need to hire a mercenary or swordsman?</h3>
+            <button class="lost-btn" onclick="getLost()">Click to Find Me</button>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Grand Line. All rights reserved. Made by a fan who didn't get lost.</p>
+    </footer>
+
+    <script>
+        function getLost() {
+            alert("Error 404: Zoro tried to open the link but ended up on a completely different website. Please send a Vivre Card.");
+        }
+    </script>
+
+</body>
+</html>
